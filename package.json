@@ -5,7 +5,7 @@
 	"private": true,
 	"devDependencies": {
 		"@eslint/js": "^9.39.5",
-		"@types/node": "^24.19.4",
+		"@types/node": "^26.6.11",
 		"eslint": "^9.39.5",
 		"eslint-config-prettier": "^10.2.0",
 		"eslint-plugin-import": "^2.32.0",
@@ -37,6 +37,6 @@
 		}
 	},
 	"engines": {
-		"node": "24.x"
+		"node": "26.x"
 	}
 }
